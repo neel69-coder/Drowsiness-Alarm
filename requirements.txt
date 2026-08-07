@@ -1,0 +1,2 @@
+# Project Dependencies
+The project requires the following dependencies:
