@@ -1,2 +1,7 @@
-torch
-torchvision
+argparse
+os
+sys
+threading
+time
+requests
+database
