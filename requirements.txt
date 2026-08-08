@@ -1,2 +1,2 @@
-torch
-torchvision
+face_recognition
+opencv-python
